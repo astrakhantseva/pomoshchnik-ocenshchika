@@ -1,0 +1,11 @@
+# Единые переводы строк: в репозитории LF, bat-файлы — CRLF.
+* text=auto eol=lf
+
+*.bat text eol=crlf
+*.command text eol=lf
+*.sh text eol=lf
+
+*.png binary
+*.ico binary
+*.icns binary
+*.pem text eol=lf

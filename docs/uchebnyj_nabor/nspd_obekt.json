@@ -1,0 +1,59 @@
+{
+ "data": {
+  "type": "FeatureCollection",
+  "features": [
+   {
+    "id": 305656497,
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [
+      6000000.0,
+      7000000.0
+     ],
+     "crs": {
+      "type": "name",
+      "properties": {
+       "name": "EPSG:3857"
+      }
+     }
+    },
+    "properties": {
+     "category": 37163,
+     "categoryName": "Помещения",
+     "options": {
+      "area": 60.5,
+      "cad_number": "63:00:000000:0001",
+      "cancel_date": null,
+      "common_data_status": "Ранее учтенный",
+      "common_property": "false",
+      "cost_index": 58757.02,
+      "cost_value": 3554799.71,
+      "facility_cad_number": null,
+      "floor": [
+       "3/Этаж"
+      ],
+      "geocoderObject": true,
+      "objdocId": 305656497,
+      "ownership_type": "Частная",
+      "params_type": null,
+      "parent_cad_number": "63:00:000000:0001",
+      "purpose": "Нежилое",
+      "readable_address": "Учебная область, г. Учебный, ул. Учебная, д. 14",
+      "registersId": 36455,
+      "registration_date": "2008-08-27T00:00:00Z",
+      "removed_GCU": false,
+      "service_common_property": null,
+      "type": "Помещение"
+     }
+    }
+   }
+  ]
+ },
+ "meta": [
+  {
+   "totalCount": 1,
+   "categoryId": 37163
+  }
+ ]
+}
